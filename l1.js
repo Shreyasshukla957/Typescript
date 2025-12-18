@@ -4,7 +4,7 @@
 // let x = "Hello";
 // x = 42; // JS allows this
 // console.log(x + 10); // 4210 instead of throwing an error
-Object.defineProperty(exports, "__esModule", { value: true });
+
 // Hard to maintain large projects → tracking types and object structures is difficult.
 // 2️⃣ Hard to maintain large projects → tracking types and object structures
 // function getUserInfo(user) {
